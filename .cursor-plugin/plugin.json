@@ -4,7 +4,7 @@
   "description": "See what's down, check uptime and response times, and manage your Odown monitors.",
   "author": { "name": "Moore Ventures Oy", "email": "support@odown.io" },
   "homepage": "https://odown.com/product/api-and-mcp/",
-  "repository": "https://github.com/mooreventures/odown-mcp",
+  "repository": "https://github.com/odownhq/odown-mcp",
   "license": "MIT",
   "keywords": ["uptime", "monitoring", "status page", "incidents", "alerts"],
   "logo": "assets/logo.png",
