@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "odown": {
+      "url": "https://api.odown.com/mcp",
+      "headers": { "Authorization": "Bearer ${ODOWN_API_KEY}" }
+    }
+  }
+}

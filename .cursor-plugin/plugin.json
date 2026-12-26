@@ -1,0 +1,22 @@
+{
+  "name": "odown",
+  "version": "1.0.0",
+  "description": "See what's down, check uptime and response times, and manage your Odown monitors.",
+  "author": { "name": "Moore Ventures Oy", "email": "support@odown.io" },
+  "homepage": "https://odown.com/product/api-and-mcp/",
+  "repository": "https://github.com/mooreventures/odown-mcp",
+  "license": "MIT",
+  "keywords": ["uptime", "monitoring", "status page", "incidents", "alerts"],
+  "logo": "assets/logo.png",
+  "mcpServers": "mcp.json",
+  "variables": {
+    "type": "object",
+    "properties": {
+      "ODOWN_API_KEY": {
+        "type": "string",
+        "description": "Your Odown API key, from Settings > API. Choose a read-only key if the assistant should only look."
+      }
+    },
+    "required": ["ODOWN_API_KEY"]
+  }
+}

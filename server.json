@@ -1,0 +1,21 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.odown/odown",
+  "title": "Odown",
+  "description": "Uptime monitoring: see what's down, check uptime and alerts, and manage your monitors.",
+  "version": "1.0.0",
+  "websiteUrl": "https://odown.com/product/api-and-mcp/",
+  "icons": [
+    {
+      "src": "https://odown.com/icons/icon-512x512.png",
+      "mimeType": "image/png",
+      "sizes": ["512x512"]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.odown.com/mcp"
+    }
+  ]
+}
